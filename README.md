@@ -1,8 +1,8 @@
-# AI Banking Natural Language to SQL Assistant
+﻿# AI Banking Natural Language to SQL Assistant
 
 ## Overview
 
-This project enables business users and analysts to ask banking analytics questions in natural language and automatically converts them into SQL queries that run on a PostgreSQL database. It combines a Streamlit user interface, a local Ollama LLM for SQL generation, and production-style SQL safety/guardrail layers.
+This project enables business users and analysts to ask banking analytics questions in natural language and automatically converts them into SQL queries that run on a PostgreSQL database. It combines a Streamlit user interface, a local Ollama LLM for SQL generation, and production-style SQL safety and guardrail layers.
 
 ## Key Features
 
@@ -20,19 +20,19 @@ This project enables business users and analysts to ask banking analytics questi
 
 ```text
 User Question
-  ?
+  ->
 Streamlit UI
-  ?
+  ->
 Schema Retrieval + Semantic Metrics
-  ?
+  ->
 Ollama LLM (SQL generation)
-  ?
+  ->
 SQL Validator
-  ?
+  ->
 Query Guardrail
-  ?
+  ->
 PostgreSQL
-  ?
+  ->
 Results Display
 ```
 
@@ -113,34 +113,34 @@ streamlit run app/streamlit_app.py
 
 ```text
 nl_sql_bank_assistant/
-+-- app/
-�   +-- __init__.py
-�   +-- streamlit_app.py
-+-- services/
-�   +-- __init__.py
-�   +-- llm_service.py
-�   +-- query_validator.py
-�   +-- semantic_metrics.py
-�   +-- sql_executor.py
-+-- utils/
-�   +-- __init__.py
-�   +-- db_connection.py
-+-- config/
-�   +-- __init__.py
-�   +-- config.py
-+-- database/
-�   +-- create_tables.sql
-�   +-- insert_sample_data.sql
-�   +-- init_db.sql
-+-- prompts/
-�   +-- sql_prompt.txt
-+-- logs/
-�   +-- .gitkeep
-+-- requirements.txt
-+-- setup.sh
-+-- README.md
-+-- .env.example
-+-- .gitignore
+├── app/
+│   ├── __init__.py
+│   └── streamlit_app.py
+├── services/
+│   ├── __init__.py
+│   ├── llm_service.py
+│   ├── query_validator.py
+│   ├── semantic_metrics.py
+│   └── sql_executor.py
+├── utils/
+│   ├── __init__.py
+│   └── db_connection.py
+├── config/
+│   ├── __init__.py
+│   └── config.py
+├── database/
+│   ├── create_tables.sql
+│   ├── insert_sample_data.sql
+│   └── init_db.sql
+├── prompts/
+│   └── sql_prompt.txt
+├── logs/
+│   └── .gitkeep
+├── requirements.txt
+├── setup.sh
+├── README.md
+├── .env.example
+└── .gitignore
 ```
 
 ## Future Improvements
